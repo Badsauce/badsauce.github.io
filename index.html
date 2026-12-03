@@ -7,6 +7,13 @@
   <title>Dance Timer</title>
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="parent">
+    <div class="color-container">
+      <h1 class="time-holder" id="clock">Current Time</h1>
+    </div>
+  </main>
   <script>
     function updateClock() {
       const now = new Date();
@@ -16,13 +23,6 @@
     updateClock(); // Run immediately so there is no 1-second delay
     setInterval(updateClock, 1000); // Update every 1000ms (1 second)
   </script>
-</head>
-<body>
-  <main class="parent">
-    <div class="color-container">
-      <h1 class="time-holder" id="clock">Current Time</h1>
-    </div>
-  </main>
   <script src="script.js"></script>
 </body>
 </html>
