@@ -9,12 +9,30 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="parent">
+  <main id="app-container" class="parent">
     <div class="color-container">
       <h1 class="time-holder" id="clock">Current Time</h1>
     </div>
   </main>
   <script>
+    function getColorProfile(currentMinute) {
+      if (currentMinute < 10) {
+        return "color-profile-1"
+      }
+      if (currentMinute < 20) {
+        return "color-profile-2"
+      }
+      if (currentMinute < 30) {
+        return "color-profile-3"
+      }
+      if (currentMinute < 40) {
+        return "color-profile-4"
+      }
+      if (currentMinute < 50) {
+        return "color-profile-5"
+      }
+      return "color-profile-6"
+    }
     function updateClock() {
       const now = new Date();
       document.getElementById("clock").textContent = now.toLocaleTimeString();
