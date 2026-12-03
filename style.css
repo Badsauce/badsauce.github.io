@@ -8,3 +8,57 @@
 .time-holder {
   font-size: clamp(4rem, 1rem + 25vh, 30rem);
 }
+
+.color-profile-1 {
+  div {
+    background-color: #3498db;
+  }
+  h1 {
+    color: #1e90ff;
+  }
+}
+
+.color-profile-2 {
+  div {
+    background-color: #3498db;
+  }
+  h1 {
+    color: #1e90ff;
+  }
+}
+
+.color-profile-3 {
+  div {
+    background-color: #3498db;
+  }
+  h1 {
+    color: #1e90ff;
+  }
+}
+
+.color-profile-4 {
+  div {
+    background-color: #3498db;
+  }
+  h1 {
+    color: #1e90ff;
+  }
+}
+
+.color-profile-5 {
+  div {
+    background-color: #3498db;
+  }
+  h1 {
+    color: #1e90ff;
+  }
+}
+
+.color-profile-6 {
+  div {
+    background-color: #3498db;
+  }
+  h1 {
+    color: #1e90ff;
+  }
+}
