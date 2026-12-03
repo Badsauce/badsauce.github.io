@@ -4,3 +4,7 @@
   align-items: center;     /* Centers vertically */
   height: 100vh;           /* Parent needs a height for vertical centering */
 }
+
+.time-holder {
+  font-size: clamp(2rem, 1rem + 3vw, 4rem);
+}
